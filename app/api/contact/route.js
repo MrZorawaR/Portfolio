@@ -18,8 +18,8 @@ export async function POST(req) {
 
     const mailOptions = {
       from: "nitish.2201301039@geetauniversity.edu.in",
-      to: "zorawarjaat315@gmail.com",
-      cc: "nitishshyoran420@gmail.com, nitish.2201301039@geetauniversity.edu.in",
+      to: "work.nitish315@gmail.com",
+      cc: "nitishshyoran420@gmail.com, zorawarjaat315@gmail.com",
       subject: `New Portfolio Inquiry: ${service} by ${firstname} ${lastname}`,
       text: `
         Name: ${firstname} ${lastname}

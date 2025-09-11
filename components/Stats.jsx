@@ -15,7 +15,7 @@ const stats = [
     text: "Technologies Used",
   },
   {
-    num: 150,
+    num: 180,
     text: "Code commits",
   },
   {

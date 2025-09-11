@@ -39,7 +39,7 @@ const about = {
     },
     {
       fieldName: "Email",
-      fieldValue: "zorawarsingh315@gmail.com",
+      fieldValue: "work.nitish315@gmail.com",
     },
     {
       fieldName: "Freelance",
@@ -86,6 +86,13 @@ const achievements = {
   description:
     "Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa, perferendis?",
   items: [
+    {
+      title: "President of CodeForge Society - The Official Tech Society of Geeta University",
+      location: "Geeta University, Panipat, Haryana",
+      description:
+        "Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa, perferendis?",
+      link: "",
+    },
     {
       title: "2nd Runner Up in Code-A-Haunt 2.0 Hackathon",
       location: "LPU, Phagwara, Punjab",
@@ -434,7 +441,7 @@ const Resume = () => {
                         </div>
                         {/* <p className="text-white/60 text-sm text-center lg:text-left">
                           {item.description}
-                        </p> */}
+                        </p> */}{item.link &&
                         <a
                           href={item.link}
                           target="_blank"
@@ -442,7 +449,7 @@ const Resume = () => {
                           className="text-accent text-sm mt-2 hover:underline"
                         >
                           Check out the achievement
-                        </a>
+                        </a>}
                       </li>
                     ))}
                   </ul>
