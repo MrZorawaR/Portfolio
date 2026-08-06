@@ -12,35 +12,38 @@ const stats = [
   },
   {
     num: 20,
-    text: "Technologies Used",
+    text: "Technologies Mastered",
   },
   {
-    num: 180,
-    text: "Code commits",
+    num: 500,
+    text: "Code Commits",
   },
   {
-    num: 130,
-    text: "LeetCode Problems Solved",
+    num: 150,
+    text: "LeetCode Solutions",
   },
 ];
+
 const Stats = () => {
   return (
-    <div className="pt-4 pb-12 xl:pt-0 xl:pb-0">
+    <div className="pt-8 pb-12 xl:pt-4 xl:pb-0">
       <div className="container mx-auto">
-        <div
-         className="flex flex-wrap gap-6 max-w-[86vw] mx-auto xl:max-w-none"
-        >
+        <div className="flex flex-wrap gap-8 max-w-[90vw] mx-auto xl:max-w-none justify-center xl:justify-start">
           {stats.map((stat, index) => (
-            <div className="flex-1 flex gap-4 items-center justify-center
-            xl:justify-start" key={index}>
-              <CountUp
-                end={stat.num}
-                key={index}
-                duration={5}
-                delay={2}
-                className="text-4xl font-extrabold xl:text-6xl"
-              /><span className="text-xl font-extrabold xl:text-2xl">+</span>
-              <p className={`${stat.text.length<15 ? "max-w-[100px]": "max-w-[160px]"} loading-snug text-white/80`}>
+            <div
+              className="flex-1 min-w-[140px] flex flex-col gap-2 items-center xl:items-start"
+              key={index}
+            >
+              <div className="flex items-baseline gap-1">
+                <CountUp
+                  end={stat.num}
+                  duration={4}
+                  delay={1.5}
+                  className="text-4xl xl:text-5xl font-primary font-semibold text-accent"
+                />
+                <span className="text-2xl font-primary text-accent">+</span>
+              </div>
+              <p className="text-white/60 text-sm uppercase tracking-wider">
                 {stat.text}
               </p>
             </div>
@@ -52,3 +55,4 @@ const Stats = () => {
 };
 
 export default Stats;
+
