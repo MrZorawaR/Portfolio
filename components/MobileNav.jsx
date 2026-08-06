@@ -10,52 +10,54 @@ import {
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { CiMenuFries } from "react-icons/ci";
+
 const links = [
   {
-    name: "home",
+    name: "Home",
     path: "/",
   },
   {
-    name: "services",
+    name: "Services",
     path: "/services",
   },
   {
-    name: "resume",
+    name: "Resume",
     path: "/resume",
   },
   {
-    name: "work",
+    name: "Work",
     path: "/work",
   },
   {
-    name: "contact",
+    name: "Contact",
     path: "/contact",
   },
 ];
+
 const MobileNav = () => {
   const pathname = usePathname();
   return (
     <Sheet>
       <SheetTrigger className="flex justify-center items-center">
-        <CiMenuFries className="text-[32px] text-accent" />
+        <CiMenuFries className="text-[28px] text-accent" />
       </SheetTrigger>
-      <SheetContent className="flex flex-col">
+      <SheetContent className="flex flex-col bg-primary border-l border-silver/10">
         <SheetTitle></SheetTitle>
-        <div className="mt-32 mb-40 text-center text-2xl">
+        <div className="mt-24 mb-20 text-center">
           <Link href="/">
-            <h1 className="text-4xl font-semibold">
-              ZorawaR <span className="text-accent">Singh</span>
+            <h1 className="text-3xl font-primary font-semibold tracking-wider">
+              Nitish <span className="text-accent">Chaudhary</span>
             </h1>
           </Link>
         </div>
-        <nav className="flex flex-col gap-8 justify-center items-center">
+        <nav className="flex flex-col gap-6 justify-center items-center">
           {links.map((link, index) => (
             <Link
               href={link.path}
               key={index}
               className={`${
-                pathname === link.path && "text-accent border-b-2 border-accent"
-              } capitalize font-xl hover:text-accent transition-all`}
+                pathname === link.path && "text-accent border-b border-accent"
+              } text-sm uppercase tracking-[2px] font-medium hover:text-accent transition-all duration-300`}
             >
               <SheetClose>{link.name}</SheetClose>
             </Link>
@@ -67,3 +69,4 @@ const MobileNav = () => {
 };
 
 export default MobileNav;
+

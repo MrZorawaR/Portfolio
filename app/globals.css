@@ -4,22 +4,27 @@
 
 @layer base {
   body {
-    @apply font-primary bg-primary text-white leading-loose;
+    @apply font-secondary bg-primary text-white leading-relaxed antialiased;
   }
-  .h1{
-    @apply text-[48px] font-semibold xl:text-[80px] leading-[1.1] ;
+
+  .h1 {
+    @apply font-primary text-[48px] font-semibold xl:text-[72px] leading-[1.1] tracking-wide;
   }
-  .h2{
-    @apply text-[36px] font-semibold xl:text-[48px] leading-[1.1] ;
+
+  .h2 {
+    @apply font-primary text-[36px] font-semibold xl:text-[48px] leading-[1.1] tracking-wide;
   }
-  .h3{
-    @apply text-[20px] font-semibold xl:text-[24px] leading-[1.1] ;
+
+  .h3 {
+    @apply font-primary text-[20px] font-semibold xl:text-[24px] leading-[1.1] tracking-wide;
   }
+
   .text-outline {
-    -webkit-text-stroke: 1px #FFF;
+    -webkit-text-stroke: 1px #c0c0c0;
   }
-  
+
   .text-outline-hover {
-    -webkit-text-stroke: 1px #00ff99;
+    -webkit-text-stroke: 1px #d4af37;
   }
 }
+

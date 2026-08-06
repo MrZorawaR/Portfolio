@@ -20,6 +20,43 @@ const projects = [
   {
     num: "01",
     category: "fullstack",
+    title: "Connecto – Real-Time Video Calling App",
+    description:
+      "Developed a platform for real-time video communication that makes group calls easier. Integrated Clerk authentication for secure session handling and protected routes, and implemented real-time video calling using the Stream Video SDK. Enhanced user experience with smooth UI animations and page transitions using Framer Motion",
+    stack: [
+      { name: "Next.js" },
+      { name: "TypeScript" },
+      { name: "Clerk Authentication" },
+      { name: "Stream SDK (GetStream.io)" },
+      { name: "Framer Motion" },
+      { name: "Tailwind CSS" }
+    ],
+    image: "/assets/work/connecto.png",
+    live: "https://connecto-mu.vercel.app/",
+    github: "",
+  },
+    {
+    num: "02",
+    category: "Full Stack",
+    title: "CLATPrep – CLAT Mock Test Platform",
+    description:
+      "Designed and developed a full-stack CLAT mock test platform that simulates real exam patterns with timed, passage-based MCQs. Implemented secure role-based access control using NextAuth middleware, built a randomized quiz generation system with negative marking (+1/−0.25), and developed a comprehensive admin dashboard for managing subjects, passages, questions, users, and test analytics. The platform currently supports over 200 registered users with detailed performance tracking, analytics, and CSV export functionality.",
+    stack: [
+      { name: "Next.js" },
+      { name: "TypeScript" },
+      { name: "Tailwind CSS" },
+      { name: "MySQL" },
+      { name: "Drizzle ORM" },
+      { name: "NextAuth.js" },
+      { name: "Zustand" },
+    ],
+    image: "/assets/work/clat.png",
+    live: "https://clatprep.vercel.app/",
+    github: "https://github.com/MrZorawaR/CLATPrep",
+  },
+  {
+    num: "03",
+    category: "fullstack",
     title: "Psychometric App",
     description:
       "Built a full-stack psychometric testing platform developed for Geeta University, enabling students to take psychometric tests. The admin panel provides complete control, allowing administrators to add or remove tests, manage users, and monitor performance. Built with modern full-stack technologies, the app ensures secure authentication.",
@@ -39,7 +76,7 @@ const projects = [
   },
 
   {
-    num: "02",
+    num: "04",
     category: "Full Stack",
     title: "AI Fashion Stylist",
     description:
@@ -57,7 +94,7 @@ const projects = [
     github: "https://github.com/MrZorawaR/AI-Fashion-Stylist",
   },
   {
-    num: "03",
+    num: "05",
     category: "Full Stack",
     title: "Prodec",
     description:
@@ -74,7 +111,7 @@ const projects = [
     github: "",
   },
   {
-    num: "04",
+    num: "06",
     category: "frontend",
     title: "Prime Tv",
     description:
@@ -91,7 +128,7 @@ const projects = [
     github: "https://github.com/sahilmor/Prime.tv",
   },
   {
-    num: "05",
+    num: "07",
     category: "Full Stack",
     title: "Carrer Flow AI",
     description:
@@ -110,7 +147,7 @@ const projects = [
     github: "https://github.com/sahilmor/CarrerFlowAI",
   },
   {
-    num: "06",
+    num: "08",
     category: "Frontend",
     title: "Quiz Master",
     description:
@@ -127,7 +164,7 @@ const projects = [
     github: "https://github.com/MrZorawaR/quiz-app",
   },
   {
-    num: "07",
+    num: "09",
     category: "Frontend",
     title: "Fasal Guru",
     description:
@@ -158,27 +195,27 @@ const Work = () => {
       initial={{ opacity: 0 }}
       animate={{
         opacity: 1,
-        transition: { delay: 2.4, duration: 0.4, ease: "easeIn" },
+        transition: { delay: 1.5, duration: 0.6, ease: "easeOut" },
       }}
       className="min-h-[80vh] flex flex-col justify-center py-12 xl:px-0 xl:py-0"
     >
       <div className="container mx-auto">
-        <div className="flex flex-col xl:flex-row xl:gap-[30px]">
+        <div className="flex flex-col xl:flex-row xl:gap-12">
           <div className="w-full h-full xl:w-[50%] xl:h-[460px] flex flex-col xl:justify-between order-2 xl:order-none">
-            <div className="flex flex-col gap-[30px] h-[50%]">
-              <div className="flex justify-between items-center gap-[30px]">
-                <div className="text-8xl leading-none font-extrabold text-transparent text-outline">
+            <div className="flex flex-col gap-6 h-[50%]">
+              <div className="flex justify-between items-center gap-6">
+                <div className="text-7xl xl:text-8xl leading-none font-primary font-semibold text-transparent text-outline">
                   {project.num}
                 </div>
-                <div className="flex gap-4 mt-4 items-center">
+                <div className="flex gap-3 items-center">
                   {project.live && (
                     <Link href={project.live} target="_blank">
                       <TooltipProvider delayDuration={100}>
                         <Tooltip>
-                          <TooltipTrigger className="w-[70px] h-[70px] rounded-full bg-white/5 group flex items-center justify-center hover:rotate-[45deg] transition-all duration-500">
-                            <BsArrowUpRight className="text-white text-3xl group-hover:text-accent " />
+                          <TooltipTrigger className="w-[56px] h-[56px] rounded-sm border border-silver/20 bg-transparent group flex items-center justify-center hover:bg-accent hover:border-accent hover:rotate-[45deg] transition-all duration-500">
+                            <BsArrowUpRight className="text-white text-2xl group-hover:text-primary" />
                           </TooltipTrigger>
-                          <TooltipContent>Live</TooltipContent>
+                          <TooltipContent>Live Demo</TooltipContent>
                         </Tooltip>
                       </TooltipProvider>
                     </Link>
@@ -187,33 +224,33 @@ const Work = () => {
                     <Link href={project.github} target="_blank">
                       <TooltipProvider delayDuration={100}>
                         <Tooltip>
-                          <TooltipTrigger className="w-[70px] h-[70px] rounded-full bg-white/5 group flex items-center justify-center">
-                            <BsGithub className="text-white text-3xl group-hover:text-accent" />
+                          <TooltipTrigger className="w-[56px] h-[56px] rounded-sm border border-silver/20 bg-transparent group flex items-center justify-center hover:bg-accent hover:border-accent transition-all duration-500">
+                            <BsGithub className="text-white text-2xl group-hover:text-primary" />
                           </TooltipTrigger>
-                          <TooltipContent>Github repository</TooltipContent>
+                          <TooltipContent>Source Code</TooltipContent>
                         </Tooltip>
                       </TooltipProvider>
                     </Link>
                   )}
                 </div>
               </div>
-              <h2 className="text-[42px] font-bold leading-none text-white group-hover:text-accent transition-all duration-500 capitalize">
+              <h2 className="text-3xl xl:text-4xl font-primary font-semibold leading-tight text-white">
                 {project.title}
               </h2>
-              <p className="text-white/60 text-justify">
+              <p className="text-white/60 leading-relaxed">
                 {project.description}
               </p>
-              <ul className="flex gap-4 flex-wrap w-full">
+              <ul className="flex gap-2 flex-wrap w-full">
                 {project.stack.map((stack, index) => (
                   <li
-                    className="lg:text-xl text-accent text-sm border p-2 rounded-full"
+                    className="text-sm text-accent border border-accent/30 px-3 py-1 rounded-sm"
                     key={index}
                   >
                     {stack.name}
                   </li>
                 ))}
               </ul>
-              <div className="border border-white w-full"></div>
+              <div className="border-b border-silver/10 w-full"></div>
             </div>
           </div>
           <div className="w-full xl:w-[50%]">
@@ -231,15 +268,15 @@ const Work = () => {
             >
               {projects.map((project, index) => (
                 <SwiperSlide key={index} className="w-full">
-                  <div className="xl:h-[460px] h-[200px] relative group flex justify-center items-center bg-pink-50/20 rounded-xl">
-                    <div className="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-all rounded-xl"></div>
+                  <div className="xl:h-[460px] h-[200px] relative group flex justify-center items-center bg-secondary/50 rounded-sm overflow-hidden">
+                    <div className="absolute inset-0 bg-black/10 group-hover:bg-black/30 transition-all duration-500"></div>
 
-                    <div className="relative w-full h-full rounded-xl">
+                    <div className="relative w-full h-full">
                       <Image
                         src={project.image}
                         fill
-                        className="object-center rounded-xl"
-                        alt="Project Image"
+                        className="object-stretch"
+                        alt={project.title}
                       />
                     </div>
                   </div>

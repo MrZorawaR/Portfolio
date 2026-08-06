@@ -17,13 +17,20 @@ import {
   SiPostman,
   SiGithub,
   SiNetlify,
+  SiMysql,
+  SiPostgresql,
+  SiSupabase,
+  SiFramer,
+  SiPython,
+  SiRecoil,
+  SiRender
 } from "react-icons/si";
 import { TbBrandCpp } from "react-icons/tb";
 
 const about = {
   title: "About Me",
   description:
-    "I’m a final-year B.Tech student at Geeta University, passionate about building impactful web solutions. I have proven my skills by winning a national-level hackathon and contributing as a Web Developer Intern at Geeta Technical Hub. Previously, I worked as a Full Stack Web Developer Intern at Naai India, where I honed my expertise in the MERN stack, Next.js, and Tailwind CSS. I thrive in dynamic environments, love solving real-world problems through code, and constantly seek to expand my technical horizons. With a strong foundation in modern web technologies, I aim to innovate and deliver user-centric applications.",
+    "I am a Computer Science graduate passionate about software engineering, AI, and building impactful technology. Currently, I am interning at Samsung Display, where I work on industrial software using C++, MFC, and automation concepts, contributing to the development and maintenance of machine software while exploring AI-driven solutions for manufacturing. Previously, I gained hands-on experience in modern web development through internships at Naai India and Geeta Technical Hub, where I contributed to the development and enhancement of the official websites of Geeta University and its sister institutes using the MERN stack, Next.js, Tailwind CSS, TypeScript, and modern frontend technologies. As a national-level hackathon winner, I thrive on solving complex real-world problems, continuously learning new technologies, and building scalable, user-centric applications with a strong focus on software engineering and innovation.",
   info: [
     {
       fieldName: "Name",
@@ -59,9 +66,14 @@ const experience = {
     "Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa, perferendis?",
   items: [
     {
+      company: "Samsung Display",
+      designation: "SDE Intern",
+      duration: "Apr 2026 - Present",
+    },
+    {
       company: "Geeta Technical Hub(GTH)",
       designation: "Website Development Intern",
-      duration: "Feb 2025 - Present",
+      duration: "Feb 2025 - Apr 2026",
     },
     {
       company: "Naai India",
@@ -155,7 +167,7 @@ const education = {
     {
       institution: "Geeta University",
       degree: "B.Tech in Computer Science",
-      duration: "Sept 2022 - Present",
+      duration: "Sept 2022 - June 2026",
     },
     {
       institution: "CBSE",
@@ -176,8 +188,16 @@ const skills = {
     "Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa, perferendis?",
   skillSets: [
     {
+      icon: <SiNextdotjs />,
+      name: "Next.js",
+    },
+    {
       icon: <FaHtml5 />,
       name: "HTML5",
+    },
+    {
+      icon: <SiTypescript />,
+      name: "Typescript",
     },
     {
       icon: <FaCss3 />,
@@ -196,28 +216,44 @@ const skills = {
       name: "Node JS",
     },
     {
+      icon: <SiSupabase />,
+      name: "Supabase",
+    },
+    {
+      icon: <SiPython />,
+      name: "Python",
+    },
+    {
       icon: <SiTailwindcss />,
       name: "Tailwind CSS",
     },
     {
-      icon: <SiNextdotjs />,
-      name: "Next.js",
+      icon: <SiRecoil />,
+      name: "Recoil.js",
     },
     {
       icon: <SiExpress />,
       name: "Express.js",
     },
     {
-      icon: <SiTypescript />,
-      name: "Typescript",
-    },
-    {
       icon: <SiMongodb />,
       name: "MongoDB",
     },
     {
+      icon: <SiMysql />,
+      name: "MySQL",
+    },
+    {
       icon: <SiCanva />,
       name: "Canva",
+    },
+    {
+      icon: <SiFramer />,
+      name: "Framer Motion",
+    },
+    {
+      icon: <SiPostgresql />,
+      name: "PostgreSQL"
     },
     {
       icon: <SiGit />,
@@ -238,6 +274,10 @@ const skills = {
     {
       icon: <SiFigma />,
       name: "Figma",
+    },
+    {
+      icon: <SiRender />,
+      name: "Render Deployment",
     },
     {
       icon: <SiBootstrap />,
@@ -302,14 +342,14 @@ const Resume = () => {
               Achievements
             </TabsTrigger>
           </TabsList>
-          <div className="min-h-[70vh] w-full">
+          <div className="min-h-[80vh] w-full">
             <TabsContent value="experience" className="w-full">
               <div className="flex flex-col gap-[30px] text-center xl:text-left">
                 <h3 className="text-4xl font-bold">{experience.title}</h3>
                 {/* <p className="max-w-[600px] text-white/60 mx-auto xl:mx-0">
                   {experience.description}
                 </p> */}
-                <ScrollArea className="lg:h-[26rem] h-[35rem]">
+                <ScrollArea className="lg:h-[35rem] h-[45rem]">
                   <ul className="grid grid-cols-1 gap-[30px] lg:grid-cols-2">
                     {experience.items.map((item, index) => {
                       return (
@@ -338,7 +378,7 @@ const Resume = () => {
                 {/* <p className="max-w-[600px] text-white/60 mx-auto xl:mx-0">
                   {education.description}
                 </p> */}
-                <ScrollArea className="lg:h-[26rem] h-[35rem]">
+                <ScrollArea className="lg:h-[35rem] h-[45rem]">
                   <ul className="grid grid-cols-1 gap-[30px] lg:grid-cols-2">
                     {education.items.map((item, index) => {
                       return (
@@ -369,7 +409,7 @@ const Resume = () => {
                     {skills.description}
                   </p> */}
                 </div>
-                <ScrollArea className="lg:h-[26rem] h-[35rem]">
+                <ScrollArea className="lg:h-[35rem] h-[45rem]">
                   <ul className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
                     {skills.skillSets.map((skill, index) => {
                       return (
@@ -425,7 +465,7 @@ const Resume = () => {
                     {achievements.description}
                   </p> */}
                 </div>
-                <ScrollArea className="lg:h-[26rem] h-[35rem]">
+                <ScrollArea className="lg:h-[35rem] h-[45rem]">
                   <ul className="grid grid-cols-1 gap-[30px]">
                     {achievements.items.map((item, index) => (
                       <li

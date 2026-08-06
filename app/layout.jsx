@@ -1,33 +1,38 @@
-import { JetBrains_Mono } from "next/font/google";
+import { Cinzel, Montserrat } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import PageTransition from "@/components/PageTransition";
 import StairEffects from "@/components/StairEffects";
 import { Toaster } from "@/components/ui/toaster";
 
-const JetBrainsMono = JetBrains_Mono({
+const cinzel = Cinzel({
   subsets: ["latin"],
-  variable: "--font-jetbrainsMono",
-  weight:['100','200','300','400','500','600','700','800']
-})
+  variable: "--font-cinzel",
+  weight: ["400", "500", "600", "700", "800", "900"],
+});
+
+const montserrat = Montserrat({
+  subsets: ["latin"],
+  variable: "--font-montserrat",
+  weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
+});
+
 export const metadata = {
-  title: "ZorawaR SingH",
-  description: "Portfolio of ZorawaR SingH",
+  title: "Nitish Chaudhary | Software Developer",
+  description:
+    "Portfolio of Nitish Chaudhary — Full-Stack Developer building high-performance web systems with precision and intent.",
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body
-        className={JetBrainsMono.variable}
-      >
-        <Header/>
-        <StairEffects/>
-        <PageTransition>
-          {children}
-        </PageTransition>
+      <body className={`${cinzel.variable} ${montserrat.variable}`}>
+        <Header />
+        <StairEffects />
+        <PageTransition>{children}</PageTransition>
         <Toaster />
       </body>
     </html>
   );
 }
+
